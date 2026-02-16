@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou o Sean Max! 👋
 
-<!--
-**Kaiser-sm/Kaiser-sm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação na UNAMA (Belém-PA) e Desenvolvedor Fullstack.
 
-Here are some ideas to get you started:
+## 🚀 Projetos de Impacto em que contribuí:
+Como muitos dos meus projetos envolvem instituições como o **Exército Brasileiro** e o **Círio de Nazaré**, os repositórios originais são privados, mas aqui está o que desenvolvi:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Sistema de Check-in (Exército Brasileiro):** Atuei no Front-end com React, criando a interface de controle de acesso e localização (LACC-DEVLINK).
+- **CadMed (Círio de Nazaré):** Responsável pela elaboração da documentação técnica e suporte no registro de incidentes de emergência.
+- **Korean Vibes:** WebApp E-commerce Fullstack em desenvolvimento (React, Node.js, PostegreSQL).
+
+## 🛠️ Tecnologias e Ferramentas:
+- **Frontend:** HTML5, CSS3, JavaScript, React, TypeScript.
+- **Backend:** Node.js, Python, MySQL.
+- **Ferramentas:** Git, GitHub, Docker.
+
+## 📫 Vamos nos conectar?
+- **LinkedIn:** [sean-max](www.linkedin.com/in/sean-max-877632329)
+- **E-mail:** seanmax384@gmail.com
